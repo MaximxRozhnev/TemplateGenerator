@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🖼️ Template Generator  
 
-## Getting Started
+Веб-приложение для создания и настройки шаблонов с динамическим текстом и изображениями.  
 
-First, run the development server:
+## ✨ Возможности  
+- 🔑 Авторизация и регистрация через **NextAuth**  
+- 🏠 Главная страница с выбором существующего шаблона или созданием нового  
+- 🎨 Настройка фона для шаблона  
+- 📝 Работа с переменными:  
+  - замена через API значениями  
+  - установка значений по умолчанию  
+- 🔤 Расположение текста на изображении с помощью drag & drop (**react-rnd**)  
+- ⚙️ Настройка свойств текста (размер, цвет, шрифт и т.д.)  
+- 📄 Генерация PDF-документов (**pdf-lib**, **jspdf**)  
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠️ Технологии  
+- **Next.js** – фреймворк для фронтенда и API  
+- **TailwindCSS** – стилизация интерфейса  
+- **Prisma** – ORM для работы с базой данных  
+- **MySQL** – база данных  
+- **NextAuth** – авторизация и регистрация  
+- **Redux Toolkit** – управление состоянием  
+- **pdf-lib / jspdf** – работа с PDF  
+- **react-rnd** – drag & drop и масштабирование элементов  
+- **bcrypt / jsonwebtoken** – безопасность
+- 
+<img width="1315" height="725" alt="image" src="https://github.com/user-attachments/assets/28fe15ba-599a-4f50-a507-d841043e7480" />
+<img width="304" height="256" alt="image" src="https://github.com/user-attachments/assets/7e511abe-f758-4733-92d0-a08bf24cb361" />
+<img width="325" height="169" alt="image" src="https://github.com/user-attachments/assets/1359e337-812d-4efe-b118-46143bf94f46" />
+<img width="383" height="357" alt="image" src="https://github.com/user-attachments/assets/e069b09b-b00c-4405-adbf-204b79cd2383" />
+<img width="1865" height="921" alt="image" src="https://github.com/user-attachments/assets/3c8783c6-76d4-42b5-8923-dd506dd0567d" />
+<img width="1862" height="1034" alt="image" src="https://github.com/user-attachments/assets/1d45c65b-afc2-4e52-915b-8c1a877ce469" />
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
