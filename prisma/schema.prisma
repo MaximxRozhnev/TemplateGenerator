@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Role {
+  id          Int     @id @default(autoincrement())
+  name        String  @unique
+  description String?
+  users       User[]
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  name      String?
+  password  String
+  roleId    Int
+  role      Role     @relation(fields: [roleId], references: [id])
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  templates Template[] // обратная связь
+}
+
+model Template {
+  id          Int           @id @default(autoincrement())
+  name        String
+  description String?
+  background  String
+  scaleX      Float?
+  scaleY      Float?
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+  htmlCode    Json?
+
+  // Связь с пользователем (создателем)
+  userId      Int
+  user        User           @relation(fields: [userId], references: [id])
+
+  variables   TemplateVariable[]
+}
+
+model TemplateVariable {
+  id         Int      @id @default(autoincrement())
+  templateId Int
+  template   Template @relation(fields: [templateId], references: [id], onDelete: Cascade)
+
+  name       String
+  default    String?
+}
