@@ -23,7 +23,7 @@
 - **pdf-lib / jspdf** – работа с PDF  
 - **react-rnd** – drag & drop и масштабирование элементов  
 - **bcrypt / jsonwebtoken** – безопасность
-- 
+
 <img width="1315" height="725" alt="image" src="https://github.com/user-attachments/assets/28fe15ba-599a-4f50-a507-d841043e7480" />
 <img width="304" height="256" alt="image" src="https://github.com/user-attachments/assets/7e511abe-f758-4733-92d0-a08bf24cb361" />
 <img width="325" height="169" alt="image" src="https://github.com/user-attachments/assets/1359e337-812d-4efe-b118-46143bf94f46" />
